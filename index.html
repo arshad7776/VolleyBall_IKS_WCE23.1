@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VOLLEYBALL – The Art, History and Spirit of the Game | WCE Sangli IKS Project</title>
+  <meta name="description" content="An Indian Knowledge Systems (IKS) academic web project at Walchand College of Engineering, Sangli exploring the art, history, FIVB 2025–2028 rules, Indian legends, and holistic sporting spirit of volleyball." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- =====================================================================
+       1. INTRODUCTION ANIMATION – VOLLEYBALL SERVE & SOUND
+       ===================================================================== -->
+  <div id="intro-overlay" class="intro-overlay" role="dialog" aria-label="Volleyball Serve Introduction" aria-modal="true">
+    <div class="intro-lighting"></div>
+    <div class="intro-net-silhouette" aria-hidden="true"></div>
+    <div class="intro-impact-ring" aria-hidden="true"></div>
+
+    <div class="intro-stage">
+      <div class="intro-serve-arena" aria-hidden="true">
+        <div class="intro-server-hand"></div>
+        <div class="intro-ball-wrap">
+          <img src="assets/images/hero-volleyball.jpg" alt="" class="intro-ball" />
+        </div>
+      </div>
+
+      <div class="intro-typography">
+        <p class="intro-kicker">WALCHAND COLLEGE OF ENGINEERING, SANGLI &bull; IKS</p>
+        <h2 class="intro-title">VOLLEYBALL</h2>
+        <p class="intro-subtitle">THE ART OF THE GAME</p>
+      </div>
+    </div>
+
+    <div class="intro-controls">
+      <button id="intro-sound-btn" class="intro-control-btn" type="button" aria-label="Play serve sound effect">
+        &#128266; Play Serve Sound
+      </button>
+      <button id="skip-intro-btn" class="intro-control-btn" type="button" aria-label="Skip introduction animation">
+        Skip Intro &rarr;
+      </button>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       2. RESPONSIVE MULTI-PAGE NAVIGATION BAR
+       ===================================================================== -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#/home" class="brand-logo" data-route="home">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="assets/icons/volleyball.svg" alt="" width="24" height="24" />
+        </span>
+        <span class="brand-text">VOLLEYBALL <small>IKS &bull; WCE</small></span>
+      </a>
+
+      <div class="nav-right-actions">
+        <button id="sound-toggle-btn" class="sound-pill" type="button" aria-pressed="true" title="Toggle UI & Serve Sound">
+          &#128266; Sound On
+        </button>
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+
+      <ul id="nav-menu" class="nav-menu">
+        <li><a href="#/home" class="nav-link active" data-route="home">Home</a></li>
+        <li><a href="#/history" class="nav-link" data-route="history">History</a></li>
+        <li><a href="#/about" class="nav-link" data-route="about">About</a></li>
+        <li><a href="#/court" class="nav-link" data-route="court">Court</a></li>
+        <li><a href="#/players" class="nav-link" data-route="players">Players</a></li>
+        <li><a href="#/skills" class="nav-link" data-route="skills">Skills</a></li>
+        <li><a href="#/rules" class="nav-link" data-route="rules">Rules</a></li>
+        <li><a href="#/championships" class="nav-link" data-route="championships">Championships</a></li>
+        <li><a href="#/iks" class="nav-link" data-route="iks">IKS Connection</a></li>
+        <li><a href="#/quiz" class="nav-link" data-route="quiz">Quiz</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="app-pages">
+    <!-- ===================================================================
+         PAGE 1: HOME
+         =================================================================== -->
+    <section id="home" class="page-view active hero-section">
+      <div class="floating-elements" aria-hidden="true">
+        <img src="assets/icons/volleyball.svg" alt="" class="float-icon float-1" />
+        <img src="assets/icons/volleyball.svg" alt="" class="float-icon float-2" />
+        <img src="assets/icons/volleyball.svg" alt="" class="float-icon float-3" />
+      </div>
+
+      <div class="hero-bg-wordmark" aria-hidden="true">VOLLEYBALL</div>
+
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <span class="editorial-eyebrow">Indian Knowledge Systems &bull; WCE Sangli</span>
+          <h1 class="hero-heading">More Than a Game.<br />A Legacy of <em>Teamwork.</em></h1>
+          <div class="hero-actions">
+            <a href="#/about" class="btn btn-primary" data-route="about">Explore Now</a>
+            <a href="#/history" class="btn btn-outline" data-route="history">View History</a>
+          </div>
+        </div>
+
+        <div class="hero-center">
+          <div class="hero-pedestal">
+            <div class="hero-ball-frame">
+              <img src="assets/images/hero-volleyball.jpg" alt="Classic leather-panelled volleyball suspended in warm editorial studio light" class="hero-central-ball" />
+            </div>
+            <div class="hero-ball-shadow" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <p class="hero-description">
+            Born in 1895 as <em>Mintonette</em> and played today by over 800 million people worldwide, volleyball unites split-second athleticism with selfless three-contact coordination—where no single player can win a point alone.
+          </p>
+          <div class="hero-meta-strip">
+            <div>
+              <span class="meta-label">Governing Body</span>
+              <strong>FIVB (Est. 1947)</strong>
+            </div>
+            <div>
+              <span class="meta-label">India</span>
+              <strong>VFI (Est. 1951)</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero-cards-row">
+        <a href="#/players" class="topic-card" data-route="players">
+          <div class="topic-card-thumb">
+            <img src="assets/images/indoor-championship.jpg" alt="Indoor volleyball action at the net" loading="lazy" />
+          </div>
+          <div class="topic-card-body">
+            <span class="topic-tag">01</span>
+            <h3>Players</h3>
+            <p>Global &amp; Indian icons</p>
+          </div>
+        </a>
+
+        <a href="#/rules" class="topic-card" data-route="rules">
+          <div class="topic-card-thumb">
+            <img src="assets/images/history-1920s.jpg" alt="Historic indoor volleyball match" loading="lazy" />
+          </div>
+          <div class="topic-card-body">
+            <span class="topic-tag">02</span>
+            <h3>Rules</h3>
+            <p>FIVB 2025–2028 code</p>
+          </div>
+        </a>
+
+        <a href="#/skills" class="topic-card" data-route="skills">
+          <div class="topic-card-thumb">
+            <img src="assets/images/beach-volleyball.jpg" alt="Beach volleyball defensive dig on sand" loading="lazy" />
+          </div>
+          <div class="topic-card-body">
+            <span class="topic-tag">03</span>
+            <h3>Skills</h3>
+            <p>8 core techniques</p>
+          </div>
+        </a>
+
+        <a href="#/championships" class="topic-card" data-route="championships">
+          <div class="topic-card-thumb">
+            <img src="assets/images/iks-mallakhamb.jpg" alt="Traditional Indian athletic discipline" loading="lazy" />
+          </div>
+          <div class="topic-card-body">
+            <span class="topic-tag">04</span>
+            <h3>Championships</h3>
+            <p>VNL, Olympics &amp; PVL</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 2: HISTORY
+         =================================================================== -->
+    <section id="history" class="page-view section section-cream">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Chronicle &bull; 1895 – Present</span>
+          <h2 class="section-title">History of Volleyball</h2>
+          <p class="section-subtitle">From a YMCA gymnasium in Massachusetts to Olympic arenas and India’s national stage.</p>
+        </div>
+
+        <div class="timeline-controls">
+          <button id="timeline-prev" class="circle-btn" type="button" aria-label="Previous historical milestone">&larr;</button>
+          <div id="timeline-years" class="timeline-years" role="tablist" aria-label="Historical Years"></div>
+          <button id="timeline-next" class="circle-btn" type="button" aria-label="Next historical milestone">&rarr;</button>
+        </div>
+
+        <div class="timeline-stage" id="timeline-stage">
+          <div class="timeline-media">
+            <img id="timeline-img" src="assets/images/history-1920s.jpg" alt="Archival photograph of early indoor volleyball" loading="lazy" />
+            <span id="timeline-year-badge" class="timeline-year-badge">1895</span>
+          </div>
+          <div class="timeline-content">
+            <span id="timeline-tag" class="editorial-eyebrow">Origin</span>
+            <h3 id="timeline-heading">Invention of Mintonette</h3>
+            <p id="timeline-desc"></p>
+            <div class="timeline-source">
+              <span>Verified Milestone &bull; FIVB &amp; Olympic Archives</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 3: ABOUT & GAME STATISTICS
+         =================================================================== -->
+    <section id="about" class="page-view section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Overview &amp; Governance</span>
+          <h2 class="section-title">About Volleyball</h2>
+          <p class="section-subtitle">A non-contact team sport built on aerial precision, communication, and collective rhythm.</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="editorial-card">
+            <h3>What Is Volleyball &amp; Its Objective?</h3>
+            <p>
+              Volleyball is a team sport in which two teams of six players (indoor) or two players (beach) are separated by a raised net. Each team’s objective is to ground the ball on the opponent’s court using at most <strong>three contacts</strong>, while preventing the ball from touching their own court.
+            </p>
+            <div class="about-mini-tags">
+              <span>Zero Physical Contact Across Net</span>
+              <span>Rally Point Scoring</span>
+            </div>
+          </article>
+
+          <article class="editorial-card">
+            <h3>Indoor vs. Beach Volleyball</h3>
+            <p>
+              <strong>Indoor Volleyball</strong> is played on a 18m &times; 9m hardwood or synthetic court with 6 players per side, specialised roles (Setter, Libero, Middle Blocker), and best-of-five sets. <strong>Beach Volleyball</strong> is played on a 16m &times; 8m sand court with 2 players per side, no substitutions, and best-of-three sets.
+            </p>
+            <div class="about-dual-imgs">
+              <img src="assets/images/indoor-championship.jpg" alt="Indoor six-a-side volleyball match" loading="lazy" />
+              <img src="assets/images/beach-volleyball.jpg" alt="Two-on-two beach volleyball match" loading="lazy" />
+            </div>
+          </article>
+
+          <article class="editorial-card">
+            <h3>Global &amp; Indian Governance</h3>
+            <p>
+              Globally, the sport is governed by the <strong>Fédération Internationale de Volleyball (FIVB)</strong>, founded in Paris in 1947 and headquartered in Lausanne, Switzerland. In India, the <strong>Volleyball Federation of India (VFI)</strong>—formed in 1951 and headquartered in Chennai—oversees national championships and India’s participation in Asian and world events. India famously won the <strong>Gold Medal at the 1958 Asian Games</strong> in Tokyo and Bronze in 1986 Seoul.
+            </p>
+          </article>
+
+          <article class="editorial-card">
+            <h3>Importance in Physical Education</h3>
+            <p>
+              In academic and engineering campuses like WCE Sangli, volleyball develops explosive vertical agility, hand-eye coordination, spatial awareness, and stress resilience. Because the ball cannot be held or carried, players must master rapid decision-making and mutual trust.
+            </p>
+          </article>
+        </div>
+
+        <div class="stats-banner" id="stats-banner">
+          <div class="stat-item">
+            <span class="stat-number" data-target="6">6</span>
+            <span class="stat-label">Indoor Players / Team</span>
+            <small>vs. 2 per team in Beach</small>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="3">3</span>
+            <span class="stat-label">Max Team Contacts</span>
+            <small>Block does not count as a hit</small>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="5">5</span>
+            <span class="stat-label">Max Sets (Best of 5)</span>
+            <small>Sets 1–4 to 25 pts &bull; Set 5 to 15</small>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="2">2</span>
+            <span class="stat-label">Min. Point Margin</span>
+            <small>Must win every set by 2+ points</small>
+          </div>
+        </div>
+
+        <div class="mechanics-strip">
+          <div class="mechanic-box">
+            <h4>Rotation System</h4>
+            <p>When a team wins the serve from the opponent, all six players rotate one position <strong>clockwise</strong> (Position 2 &rarr; 1, 1 &rarr; 6, etc.).</p>
+          </div>
+          <div class="mechanic-box">
+            <h4>Substitutions</h4>
+            <p>Under FIVB rules, a team is permitted up to <strong>6 regular substitutions per set</strong>. A starting player may leave and re-enter once per set in the same slot.</p>
+          </div>
+          <div class="mechanic-box">
+            <h4>The Libero Role</h4>
+            <p>A defensive specialist wearing a contrasting jersey who plays exclusively in the back row, cannot serve (in standard FIVB indoor rules) or complete an attack above net height, and enjoys unlimited replacements.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 4: COURT & EQUIPMENT
+         =================================================================== -->
+    <section id="court" class="page-view section section-cream">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">FIVB Official Dimensions (2025–2028)</span>
+          <h2 class="section-title">Court &amp; Equipment</h2>
+          <p class="section-subtitle">Click any player position (1–6) on the 18m &times; 9m court to inspect its rotational role and tactical duties.</p>
+        </div>
+
+        <div class="court-interactive-grid">
+          <div class="court-svg-wrap">
+            <svg viewBox="0 0 720 400" class="court-svg" role="img" aria-label="Interactive FIVB Volleyball Court Diagram">
+              <rect x="10" y="10" width="700" height="380" rx="8" fill="#EAE3D7" stroke="#D8CDBB" stroke-width="2" />
+              <text x="360" y="32" text-anchor="middle" class="svg-label-muted">FREE ZONE (Min. 3m sides / 5m FIVB)</text>
+
+              <rect x="24" y="65" width="46" height="270" fill="#D8CDBB" opacity="0.45" />
+              <text x="47" y="200" text-anchor="middle" transform="rotate(-90 47 200)" class="svg-label-small">SERVICE ZONE (9m)</text>
+              <rect x="650" y="65" width="46" height="270" fill="#D8CDBB" opacity="0.45" />
+              <text x="673" y="200" text-anchor="middle" transform="rotate(90 673 200)" class="svg-label-small">SERVICE ZONE (9m)</text>
+
+              <rect x="70" y="65" width="580" height="270" fill="#F5F1E9" stroke="#252A28" stroke-width="3" />
+              <rect x="263" y="65" width="97" height="270" fill="#B87948" opacity="0.14" />
+              <rect x="360" y="65" width="97" height="270" fill="#B87948" opacity="0.14" />
+
+              <line x1="263" y1="65" x2="263" y2="335" stroke="#252A28" stroke-width="2.5" />
+              <line x1="457" y1="65" x2="457" y2="335" stroke="#252A28" stroke-width="2.5" />
+
+              <line x1="360" y1="50" x2="360" y2="350" stroke="#B87948" stroke-width="5" stroke-dasharray="8 4" />
+              <circle cx="360" cy="52" r="6" fill="#252A28" />
+              <circle cx="360" cy="348" r="6" fill="#252A28" />
+
+              <text x="360" y="368" text-anchor="middle" class="svg-label-dark">Total Length: 18 m (9 m + 9 m)</text>
+              <text x="311" y="84" text-anchor="middle" class="svg-label-small">3 m</text>
+              <text x="409" y="84" text-anchor="middle" class="svg-label-small">3 m</text>
+              <text x="166" y="84" text-anchor="middle" class="svg-label-small">Back Row (6 m)</text>
+              <text x="553" y="84" text-anchor="middle" class="svg-label-small">Back Row (6 m)</text>
+              <text x="360" y="42" text-anchor="middle" class="svg-label-bronze">NET (Men: 2.43 m | Women: 2.24 m)</text>
+
+              <g class="court-pos active" data-pos="1" tabindex="0" role="button" aria-label="Position 1 Right Back Server">
+                <circle cx="145" cy="280" r="24" />
+                <text x="145" y="286" text-anchor="middle">1</text>
+              </g>
+              <g class="court-pos" data-pos="6" tabindex="0" role="button" aria-label="Position 6 Middle Back">
+                <circle cx="145" cy="200" r="24" />
+                <text x="145" y="206" text-anchor="middle">6</text>
+              </g>
+              <g class="court-pos" data-pos="5" tabindex="0" role="button" aria-label="Position 5 Left Back">
+                <circle cx="145" cy="120" r="24" />
+                <text x="145" y="126" text-anchor="middle">5</text>
+              </g>
+              <g class="court-pos" data-pos="2" tabindex="0" role="button" aria-label="Position 2 Right Front">
+                <circle cx="311" cy="280" r="24" />
+                <text x="311" y="286" text-anchor="middle">2</text>
+              </g>
+              <g class="court-pos" data-pos="3" tabindex="0" role="button" aria-label="Position 3 Middle Front">
+                <circle cx="311" cy="200" r="24" />
+                <text x="311" y="206" text-anchor="middle">3</text>
+              </g>
+              <g class="court-pos" data-pos="4" tabindex="0" role="button" aria-label="Position 4 Left Front">
+                <circle cx="311" cy="120" r="24" />
+                <text x="311" y="126" text-anchor="middle">4</text>
+              </g>
+
+              <g class="court-pos-opp" aria-hidden="true">
+                <circle cx="409" cy="120" r="18" /><text x="409" y="125" text-anchor="middle">2</text>
+                <circle cx="409" cy="200" r="18" /><text x="409" y="205" text-anchor="middle">3</text>
+                <circle cx="409" cy="280" r="18" /><text x="409" y="285" text-anchor="middle">4</text>
+                <circle cx="575" cy="120" r="18" /><text x="575" y="125" text-anchor="middle">1</text>
+                <circle cx="575" cy="200" r="18" /><text x="575" y="205" text-anchor="middle">6</text>
+                <circle cx="575" cy="280" r="18" /><text x="575" y="285" text-anchor="middle">5</text>
+              </g>
+            </svg>
+          </div>
+
+          <aside class="court-info-panel" id="court-info-panel" aria-live="polite">
+            <span class="editorial-eyebrow" id="pos-zone">Back Row &bull; Zone 1</span>
+            <h3 id="pos-title">Position 1 — Right Back (Server)</h3>
+            <p id="pos-desc">The starting server for each rotation. Responsible for deep-court serve reception, defending cross-court spikes down the right sideline, and transitioning into back-row attacks (D-ball) when played by an opposite hitter.</p>
+            <div class="pos-meta">
+              <div>
+                <span>Primary Role</span>
+                <strong id="pos-role">Server / Back-Right Defender</strong>
+              </div>
+              <div>
+                <span>Row Rule</span>
+                <strong id="pos-rule">Must take off behind 3m line to attack</strong>
+              </div>
+            </div>
+            <div class="pos-quick-btns" aria-label="Quick select court position">
+              <button type="button" class="pos-pill active" data-pos="1">P1</button>
+              <button type="button" class="pos-pill" data-pos="2">P2</button>
+              <button type="button" class="pos-pill" data-pos="3">P3</button>
+              <button type="button" class="pos-pill" data-pos="4">P4</button>
+              <button type="button" class="pos-pill" data-pos="5">P5</button>
+              <button type="button" class="pos-pill" data-pos="6">P6</button>
+            </div>
+          </aside>
+        </div>
+
+        <div class="equipment-grid">
+          <div class="equip-card">
+            <h4>Volleyball</h4>
+            <p>Spherical synthetic leather; <strong>65–67 cm</strong> circumference, <strong>260–280 g</strong> weight, 0.30–0.325 kg/cm&sup2; internal pressure.</p>
+          </div>
+          <div class="equip-card">
+            <h4>Net &amp; Posts</h4>
+            <p>1 m wide, 9.5–10 m long; top height <strong>2.43 m</strong> (Men) and <strong>2.24 m</strong> (Women) with 10 cm square black mesh.</p>
+          </div>
+          <div class="equip-card">
+            <h4>Antennas</h4>
+            <p>Two flexible fibreglass rods (<strong>1.80 m</strong> long, 10 mm diameter) extending 80 cm above the net to mark legal crossing space.</p>
+          </div>
+          <div class="equip-card">
+            <h4>Knee Pads</h4>
+            <p>High-density foam padding worn by defenders and Liberos to absorb impact during diving saves and floor digs.</p>
+          </div>
+          <div class="equip-card">
+            <h4>Sports Shoes</h4>
+            <p>Non-marking gum-rubber outsoles engineered for lateral court grip and shock absorption during repeated vertical jumps.</p>
+          </div>
+          <div class="equip-card">
+            <h4>Court Markings</h4>
+            <p>All lines are <strong>5 cm wide</strong> in light contrasting white, included within the 18m &times; 9m boundary measurements.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 5: PLAYERS (With Authentic Photographs + Fallback)
+         =================================================================== -->
+    <section id="players" class="page-view section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Icons of the Court</span>
+          <h2 class="section-title">Player Profiles</h2>
+          <p class="section-subtitle">World champions, Olympic legends, and India’s finest pioneers. Click any card for full career highlights.</p>
+        </div>
+
+        <div class="carousel-toolbar">
+          <div class="filter-pills" role="group" aria-label="Filter players by region">
+            <button type="button" class="filter-pill active" data-player-filter="all">All Players (13)</button>
+            <button type="button" class="filter-pill" data-player-filter="international">International (8)</button>
+            <button type="button" class="filter-pill" data-player-filter="indian">Indian Legends (5)</button>
+          </div>
+          <div class="carousel-nav">
+            <button id="player-prev" class="circle-btn" type="button" aria-label="Previous players">&larr;</button>
+            <button id="player-next" class="circle-btn" type="button" aria-label="Next players">&rarr;</button>
+          </div>
+        </div>
+
+        <div class="carousel-viewport" id="player-viewport">
+          <div class="carousel-track" id="player-track"></div>
+        </div>
+        <div class="carousel-dots" id="player-dots" aria-label="Player carousel pagination"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 6: SKILLS & TECHNIQUES
+         =================================================================== -->
+    <section id="skills" class="page-view section section-cream">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Technical Mastery</span>
+          <h2 class="section-title">Skills &amp; Techniques</h2>
+          <p class="section-subtitle">Eight foundational skills that turn three rapid contacts into a coordinated attack.</p>
+        </div>
+
+        <div class="carousel-toolbar">
+          <span class="swipe-hint">Swipe or use arrows to explore all 8 techniques</span>
+          <div class="carousel-nav">
+            <button id="skill-prev" class="circle-btn" type="button" aria-label="Previous skills">&larr;</button>
+            <button id="skill-next" class="circle-btn" type="button" aria-label="Next skills">&rarr;</button>
+          </div>
+        </div>
+
+        <div class="carousel-viewport" id="skill-viewport">
+          <div class="carousel-track" id="skill-track"></div>
+        </div>
+        <div class="carousel-dots" id="skill-dots" aria-label="Skills carousel pagination"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 7: RULES & REGULATIONS
+         =================================================================== -->
+    <section id="rules" class="page-view section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Official FIVB Volleyball Rules 2025–2028</span>
+          <h2 class="section-title">Rules &amp; Regulations</h2>
+          <p class="section-subtitle">Clear, beginner-friendly explanations of how the modern game is officiated.</p>
+        </div>
+
+        <div class="rules-layout" id="rules-accordion"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 8: CHAMPIONSHIPS & TOURNAMENTS
+         =================================================================== -->
+    <section id="championships" class="page-view section section-cream">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Global &amp; Indian Calendar</span>
+          <h2 class="section-title">Championships &amp; Tournaments</h2>
+          <p class="section-subtitle">Verified fixtures, results, and upcoming major competitions. <strong>Last Updated: 14 December 2026</strong>.</p>
+        </div>
+
+        <div class="carousel-toolbar">
+          <div class="filter-pills" role="group" aria-label="Filter tournaments by status">
+            <button type="button" class="filter-pill active" data-tourney-filter="all">All Events</button>
+            <button type="button" class="filter-pill" data-tourney-filter="Live">Live Now</button>
+            <button type="button" class="filter-pill" data-tourney-filter="Upcoming">Upcoming</button>
+            <button type="button" class="filter-pill" data-tourney-filter="Completed">Completed (2026)</button>
+          </div>
+          <div class="carousel-nav">
+            <button id="tourney-prev" class="circle-btn" type="button" aria-label="Previous tournaments">&larr;</button>
+            <button id="tourney-next" class="circle-btn" type="button" aria-label="Next tournaments">&rarr;</button>
+          </div>
+        </div>
+
+        <div class="carousel-viewport" id="tourney-viewport">
+          <div class="carousel-track" id="tourney-track"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 9: INDIAN KNOWLEDGE SYSTEMS (IKS) CONNECTION
+         =================================================================== -->
+    <section id="iks" class="page-view section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Academic Perspective &bull; WCE Sangli</span>
+          <h2 class="section-title">Indian Knowledge Systems (IKS) Connection</h2>
+          <p class="section-subtitle">Bridging a modern global sport with India’s timeless philosophy of physical culture, focus, and collective harmony.</p>
+        </div>
+
+        <div class="iks-hero-panel">
+          <div class="iks-photo">
+            <img src="assets/images/iks-mallakhamb.jpg" alt="Traditional Indian Mallakhamb practice in a sunlit akhada courtyard" loading="lazy" />
+          </div>
+          <div class="iks-intro">
+            <span class="editorial-eyebrow">Historical Accuracy &amp; Cultural Synthesis</span>
+            <h3>Shared Values Across Continents</h3>
+            <p>
+              <strong>Historical Note:</strong> Modern volleyball originated in the United States in 1895 (invented by William G. Morgan), not in ancient India. Within the Indian Knowledge Systems (IKS) curriculum, we examine how volleyball resonates deeply with India’s traditional ethos of <em>Vyayama</em> (disciplined physical exercise), <em>Kridashastra</em> (the science of play), and holistic well-being (<em>Sharira</em>, <em>Manas</em>, and <em>Buddhi</em>).
+            </p>
+            <p>
+              Indian tradition views sport not merely as entertainment, but as <em>Sadhana</em>—a practice of self-mastery, breath control (<em>Pranayama</em>), unselfish teamwork (<em>Sangha Shakti</em>), and dignified sportsmanship (<em>Khela Bhavana</em>).
+            </p>
+          </div>
+        </div>
+
+        <div class="iks-pillars-grid">
+          <div class="iks-pillar">
+            <h4>Discipline &amp; Self-Control (<em>Samyama</em>)</h4>
+            <p>Volleyball forbids holding or throwing the ball and separates opponents by a net—demanding emotional composure and strict technical discipline under pressure.</p>
+          </div>
+          <div class="iks-pillar">
+            <h4>Concentration &amp; Mental Strength (<em>Ekagrata</em>)</h4>
+            <p>Reading a setter’s hands or receiving a 110 km/h jump serve requires the same single-pointed awareness cultivated in Yoga and traditional martial arts.</p>
+          </div>
+          <div class="iks-pillar">
+            <h4>Teamwork &amp; Responsibility (<em>Sangha</em>)</h4>
+            <p>With three mandatory team contacts and clockwise rotation, every player must master every zone—mirroring collective responsibility over ego.</p>
+          </div>
+          <div class="iks-pillar">
+            <h4>Holistic Well-Being (<em>Swasthya</em>)</h4>
+            <p>In Ayurveda and classical Indian education, physical vitality supports mental clarity and ethical character, making team sports vital to student life.</p>
+          </div>
+        </div>
+
+        <div class="iks-comparison">
+          <h3 class="iks-comp-title">Traditional Indian Sports &amp; Volleyball: A Comparative Lens</h3>
+          <div class="iks-sports-grid">
+            <article class="iks-sport-card">
+              <span class="iks-sport-tag">Maharashtra Heritage</span>
+              <h4>Mallakhamb</h4>
+              <p>Develops core balance, grip strength, and spatial body awareness—the exact neuromuscular control needed for mid-air spiking and landing safely.</p>
+            </article>
+            <article class="iks-sport-card">
+              <span class="iks-sport-tag">Breath &amp; Teamwork</span>
+              <h4>Kabaddi</h4>
+              <p>Combines explosive raids with synchronized chain-defense and breath regulation, paralleling volleyball’s transition between block and counter-attack.</p>
+            </article>
+            <article class="iks-sport-card">
+              <span class="iks-sport-tag">Agility &amp; Reflex</span>
+              <h4>Kho-Kho</h4>
+              <p>Cultivates rapid directional changes, peripheral vision, and split-second court anticipation—essential traits for a volleyball Libero.</p>
+            </article>
+            <article class="iks-sport-card">
+              <span class="iks-sport-tag">Akhada Discipline</span>
+              <h4>Wrestling (Kushti)</h4>
+              <p>Emphasizes daily routine, respect for the Guru and opponent, and lower-body power—qualities that elevate vertical leap and court resilience.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 10: QUIZ & PROJECT DETAILS
+         =================================================================== -->
+    <section id="quiz" class="page-view section section-cream">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Test Your Knowledge</span>
+          <h2 class="section-title">Interactive Volleyball Quiz</h2>
+          <p class="section-subtitle">12 questions spanning history, FIVB 2025–2028 rules, court geometry, legends, and IKS values.</p>
+        </div>
+
+        <div class="quiz-card" id="quiz-card">
+          <div id="quiz-play-area">
+            <div class="quiz-top-bar">
+              <span id="quiz-progress-text">Question 1 of 12</span>
+              <span class="quiz-score-badge">Score: <strong id="quiz-score">0</strong></span>
+            </div>
+            <div class="quiz-progress-track" aria-hidden="true">
+              <div id="quiz-progress-fill" class="quiz-progress-fill"></div>
+            </div>
+
+            <span id="quiz-category" class="editorial-eyebrow">History</span>
+            <h3 id="quiz-question" class="quiz-question">Loading question...</h3>
+
+            <div id="quiz-options" class="quiz-options" role="radiogroup" aria-label="Quiz answer choices"></div>
+
+            <div id="quiz-feedback" class="quiz-feedback" hidden>
+              <p id="quiz-feedback-text"></p>
+              <button id="quiz-next-btn" class="btn btn-primary" type="button">Next Question &rarr;</button>
+            </div>
+          </div>
+
+          <div id="quiz-result-area" class="quiz-result-area" hidden>
+            <span class="editorial-eyebrow">Quiz Complete</span>
+            <h3 id="quiz-result-heading">Your Final Score</h3>
+            <div class="quiz-final-score" id="quiz-final-score">0 / 12</div>
+            <p id="quiz-result-message"></p>
+            <button id="quiz-restart-btn" class="btn btn-primary" type="button">Restart Quiz</button>
+          </div>
+        </div>
+
+        <div class="project-card" id="project">
+          <div class="project-details-grid">
+            <div>
+              <span class="meta-label">Project Title</span>
+              <p><strong>Volleyball – The Art, History and Spirit of the Game</strong></p>
+            </div>
+            <div>
+              <span class="meta-label">Institution</span>
+              <p><strong>Walchand College of Engineering, Sangli</strong> (Maharashtra, India)</p>
+            </div>
+            <div>
+              <span class="meta-label">Subject</span>
+              <p><strong>Indian Knowledge Systems (IKS)</strong></p>
+            </div>
+            <div>
+              <span class="meta-label">Department</span>
+              <p><strong>Computer Science and Engineering</strong></p>
+            </div>
+            <div>
+              <span class="meta-label">Academic Year</span>
+              <p><strong>2026–27</strong></p>
+            </div>
+            <div>
+              <span class="meta-label">Faculty Guide</span>
+              <p>[Enter Faculty Guide Name]</p>
+            </div>
+          </div>
+
+          <div class="project-team-box">
+            <span class="meta-label">Project Team Members</span>
+            <p><strong>Arshad Mujawar &bull; Ashish Suryawanshi &bull; Prathamesh Indurkar &bull; Vishal Katale</strong></p>
+          </div>
+
+          <div class="project-ack">
+            <h4>Acknowledgement</h4>
+            <p>
+              We express our sincere gratitude to the Department of Computer Science and Engineering and the Indian Knowledge Systems (IKS) faculty at Walchand College of Engineering, Sangli, for encouraging an interdisciplinary exploration that unites modern web engineering, global sports science, and India’s timeless traditions of physical and mental discipline.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       PLAYER PROFILE MODAL
+       ===================================================================== -->
+  <div id="player-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-player-name" hidden>
+    <div class="modal-card">
+      <button id="modal-close-btn" class="modal-close" type="button" aria-label="Close player profile">&times;</button>
+      <div class="modal-header">
+        <div id="modal-avatar" class="player-avatar large"></div>
+        <div>
+          <span id="modal-country" class="editorial-eyebrow"></span>
+          <h3 id="modal-player-name"></h3>
+          <p id="modal-position" class="modal-pos"></p>
+        </div>
+      </div>
+      <p id="modal-bio" class="modal-bio"></p>
+      <div class="modal-lists">
+        <div>
+          <h4>Major Achievements</h4>
+          <ul id="modal-achievements"></ul>
+        </div>
+        <div>
+          <h4>Career Highlights</h4>
+          <ul id="modal-highlights"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>VOLLEYBALL – The Art, History and Spirit of the Game</h3>
+        <p>Walchand College of Engineering, Sangli &bull; Indian Knowledge Systems (IKS)</p>
+        <button id="replay-intro-btn" class="btn btn-outline-light" type="button">Replay Serve Intro (With Sound)</button>
+      </div>
+
+      <div class="footer-links">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="#/home" data-route="home">Home</a></li>
+          <li><a href="#/history" data-route="history">History</a></li>
+          <li><a href="#/about" data-route="about">About</a></li>
+          <li><a href="#/court" data-route="court">Court &amp; Equipment</a></li>
+          <li><a href="#/players" data-route="players">Players</a></li>
+          <li><a href="#/skills" data-route="skills">Skills</a></li>
+          <li><a href="#/rules" data-route="rules">Rules</a></li>
+          <li><a href="#/championships" data-route="championships">Championships</a></li>
+          <li><a href="#/iks" data-route="iks">IKS Connection</a></li>
+          <li><a href="#/quiz" data-route="quiz">Quiz &amp; Project</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Official Sources</h4>
+        <ul>
+          <li><a href="https://www.fivb.com/" target="_blank" rel="noopener noreferrer">FIVB Official Website</a></li>
+          <li><a href="https://en.volleyballworld.com/" target="_blank" rel="noopener noreferrer">Volleyball World</a></li>
+          <li><a href="https://olympics.com/en/sports/volleyball/" target="_blank" rel="noopener noreferrer">Olympics – Volleyball</a></li>
+          <li><a href="https://www.volleyballindia.com/" target="_blank" rel="noopener noreferrer">Volleyball Federation of India</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 IKS Academic Project &bull; Walchand College of Engineering, Sangli. Built with HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+      <a href="#top" id="back-to-top-btn" class="back-to-top" aria-label="Back to top">Back to Top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

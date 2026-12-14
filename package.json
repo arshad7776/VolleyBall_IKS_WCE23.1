@@ -1,0 +1,12 @@
+{
+  "name": "volleyball-iks-wce-sangli",
+  "version": "1.0.0",
+  "description": "Volleyball - The Art, History and Spirit of the Game | IKS Project, WCE Sangli",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
